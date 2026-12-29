@@ -301,7 +301,7 @@ export default function Home() {
                 </p>
 
                 <p className="text-gray-700 text-lg leading-relaxed">
-                  Based in <span className="font-semibold">Florida</span>, Taylor works with a wide range of borrowers and prides himself on fast communication, honest advice, and solutions that make sense for real life. His goal is not just to get loans approved, but to build long-term relationships built on trust and results.
+                  Based in <span className="font-semibold">Tampa, Florida</span>, Taylor works with a wide range of borrowers across Tampa Bay and prides himself on fast communication, honest advice, and solutions that make sense for real life. He prices insurance, flood and HOA costs into every pre-approval (<a href="/articles/tampa-home-insurance-hoa-costs" className="text-primary-green underline">how insurance and HOA costs change a Tampa payment</a>). His goal is not just to get loans approved, but to build long-term relationships built on trust and results.
                 </p>
 
                 <p className="text-gray-500 text-sm mt-4">
